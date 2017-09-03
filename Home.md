@@ -14,4 +14,4 @@
     sudo yum install devtoolset-6-gcc devtoolset-6-gcc-c++
     sudo scl enable devtoolset-6 bash
     cmake3 . -DCMAKE_BUILD_TYPE=Release
-make 
+    make 
