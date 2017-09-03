@@ -3,6 +3,7 @@
 
 ### CentOS 6 Build
 For GCC 5.3.1:
+
     sudo yum install centos-release-scl cmake3
     sudo yum install devtoolset-4-gcc devtoolset-4-gcc-c++
     sudo scl enable devtoolset-4 bash
@@ -10,6 +11,7 @@ For GCC 5.3.1:
     make
 
 For GCC 6.x:
+
     sudo yum install centos-release-scl cmake3
     sudo yum install devtoolset-6-gcc devtoolset-6-gcc-c++
     sudo scl enable devtoolset-6 bash
