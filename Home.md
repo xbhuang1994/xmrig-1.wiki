@@ -17,3 +17,5 @@ For GCC 6.x:
     sudo source /opt/rh/devtoolset-6/enable  or (scl enable devtoolset-6 bash)
     cmake3 . -DCMAKE_BUILD_TYPE=Release
     make 
+
+Note:大陸的Yum源通常沒有cmake3，你需要自己便宜安裝。
